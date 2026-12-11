@@ -1,5 +1,5 @@
 {
-  "title": "Lecteur d’empreintes",
+  "title": "OmaEmpreinte",
   "checking": "Vérification du capteur…",
   "ready": "Capteur disponible dans fprintd",
   "usbOnly": "Capteur détecté en USB. Pilote indisponible dans fprintd.",

@@ -1,5 +1,5 @@
 {
-  "title": "Fingerprint reader",
+  "title": "OmaEmpreinte",
   "checking": "Checking the sensor…",
   "ready": "Sensor available to fprintd",
   "usbOnly": "USB sensor detected. Driver unavailable to fprintd.",

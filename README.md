@@ -1,4 +1,4 @@
-# Fingerprint Reader for Omarchy
+# OmaEmpreinte for Omarchy
 
 An Omarchy 4.6 bar widget for checking a fingerprint reader, enrolling a finger through Omarchy's native setup, and testing fingerprint recognition.
 

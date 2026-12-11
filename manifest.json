@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "mus.fingerprint",
-  "name": "Fingerprint Reader",
+  "name": "OmaEmpreinte",
   "version": "1.0.0",
   "author": "Tamdint Design",
   "description": "Check the fingerprint reader, enroll a finger, and verify recognition.",
@@ -12,7 +12,7 @@
     "barWidget": "BarWidget.qml"
   },
   "barWidget": {
-    "displayName": "Fingerprint Reader",
+    "displayName": "OmaEmpreinte",
     "description": "Fingerprint sensor status and enrollment",
     "category": "System",
     "allowMultiple": false,
