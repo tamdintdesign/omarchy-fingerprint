@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mus.fingerprint",
+  "name": "Fingerprint Reader",
+  "version": "1.0.0",
+  "author": "Tamdint Design",
+  "description": "Check the fingerprint reader, enroll a finger, and verify recognition.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Fingerprint Reader",
+    "description": "Fingerprint sensor status and enrollment",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/tamdintdesign/omarchy-fingerprint"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Lecteur d’empreintes",
+  "checking": "Vérification du capteur…",
+  "ready": "Capteur disponible dans fprintd",
+  "usbOnly": "Capteur détecté en USB. Pilote indisponible dans fprintd.",
+  "missing": "Aucun lecteur disponible",
+  "error": "État du capteur indisponible",
+  "enrolled": {"one": "%1 empreinte enregistrée", "other": "%1 empreintes enregistrées"},
+  "lockConfigured": "Empreinte configurée pour le verrouillage",
+  "lockNotConfigured": "Empreinte inactive pour le verrouillage",
+  "enroll": "Configurer une empreinte",
+  "verify": "Tester une empreinte",
+  "refresh": "Actualiser l’état"
+}

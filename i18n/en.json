@@ -1,0 +1,14 @@
+{
+  "title": "Fingerprint reader",
+  "checking": "Checking the sensor…",
+  "ready": "Sensor available to fprintd",
+  "usbOnly": "USB sensor detected. Driver unavailable to fprintd.",
+  "missing": "No reader available",
+  "error": "Sensor status unavailable",
+  "enrolled": {"one": "%1 fingerprint enrolled", "other": "%1 fingerprints enrolled"},
+  "lockConfigured": "Fingerprint configured for screen unlock",
+  "lockNotConfigured": "Fingerprint unavailable for screen unlock",
+  "enroll": "Set up a fingerprint",
+  "verify": "Test a fingerprint",
+  "refresh": "Refresh status"
+}
